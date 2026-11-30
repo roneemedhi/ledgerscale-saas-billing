@@ -2,7 +2,8 @@
 
 > **Multi-tenant B2B SaaS usage billing, revenue recognition, and compliance tracker.**
 
-🔗 **Live Portfolio & Sandboxes:** [productbyronee.me](https://productbyronee.me)
+🚀 **Live Interactive Demo:** [Launch App](https://ledgerscale-financia-7cob.bolt.host/)  
+🌐 **Full Executive Portfolio:** [productbyronee.me](https://productbyronee.me)
 
 ## Overview
 **LedgerScale** models modern multi-tenant SaaS monetization infrastructure—handling metered API/token consumption, seat-based subscriptions, automated invoicing workflows, and audit-ready financial compliance tracking.
